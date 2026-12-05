@@ -12,7 +12,7 @@ st.title("🏭 Factory Optimization Dashboard")
 st.write("Shipping Performance, Profitability and Factory Optimization Analysis")
 
 # Load dataset
-file_path = Path(_file_).with_name("Factory_Dashboard_Data.csv")
+file_path = Path(__file__).with_name("Factory_Dashboard_Data.csv")
 df = pd.read_csv(file_path)
 
 # Convert numeric columns

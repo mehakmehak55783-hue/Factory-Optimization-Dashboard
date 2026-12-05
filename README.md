@@ -47,3 +47,6 @@ streamlit run app.py
 Conclusion
 
 The dashboard provides insights into shipping performance and product profitability, helping identify operational bottlenecks and opportunities for improvement.
+## Live Dashboard
+
+[Open Factory Optimization Dashboard]https://factory-optimization-dashboard-nnxfeudgqr6sfbmggxaawr.streamlit.app/
